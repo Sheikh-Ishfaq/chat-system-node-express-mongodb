@@ -1,0 +1,19 @@
+.chat {
+  background-color: bisque;
+  padding: 1%;
+  display: inline-block;
+  border-radius: 10%;
+}
+.msg {
+  background-color: blue;
+  color: white;
+}
+
+.new-form {
+  padding: 2%;
+  background-color: #edf7f6;
+}
+.edit-form {
+  padding: 2%;
+  background-color: #d4efec;
+}
